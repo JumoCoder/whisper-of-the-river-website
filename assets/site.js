@@ -1,13 +1,27 @@
+if (document.body.classList.contains("landing")) {
+  const navigation = performance.getEntriesByType("navigation")[0];
+  const fromSite = document.referrer.startsWith(new URL("./", location.href).href);
+  if (navigation?.type === "reload" || (navigation?.type !== "back_forward" && !fromSite)) {
+    if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
+    history.scrollRestoration = "manual";
+    window.addEventListener("pageshow", () => {
+      window.scrollTo(0, 0);
+    }, { once: true });
+  }
+}
+
 document.querySelectorAll("button[data-open]").forEach((button) => {
   const dialog = document.getElementById(button.dataset.open);
-  button.addEventListener("click", () => {
+  button.addEventListener("click", (event) => {
     const footage = dialog.querySelector("[data-src]");
     if (footage) footage.src = footage.dataset.src;
+    dialog.toggleAttribute("data-pointer-open", event.detail > 0);
     dialog.showModal();
   });
 });
 
 document.querySelectorAll("dialog").forEach((dialog) => {
+  dialog.addEventListener("keydown", () => dialog.removeAttribute("data-pointer-open"));
   dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (event) => {
     if (event.target.closest("a")) dialog.close();

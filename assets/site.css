@@ -138,6 +138,8 @@ dialog { background: var(--river); color: white; border: 0; padding: 0; }
 dialog::backdrop { background: #171127bc; }
 .close,.menu-toggle { min-width: 44px; min-height: 44px; place-items: center; }
 .close { display: grid; position: absolute; top: 12px; right: 10px; z-index: 1; border-radius: 50%; background: var(--river); }
+.close { -webkit-tap-highlight-color: transparent; }
+dialog[data-pointer-open] .close:focus { outline: none; }
 #film { border-radius: 18px; overflow: hidden; }
 .footage { max-height: 88svh; max-width: 92vw; }
 #menu { margin: 0 0 0 auto; width: min(85vw,320px); max-width: none; height: 100%; max-height: none; padding: 60px 20px 25px; }
