@@ -1,0 +1,42 @@
+.inside {
+  max-width: 76ch;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.inside .notice {
+  border-inline-start: 3px solid var(--cream);
+  padding: .75rem 1rem;
+  background: rgb(255 255 255 / 8%);
+}
+
+.inside .toc {
+  display: grid;
+  gap: .4rem 1.5rem;
+  margin-block: 2rem;
+}
+
+.inside .toc a {
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.inside .prose section {
+  margin-block: 2.25rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.inside .prose h2 {
+  font-size: clamp(1.65rem, 4vw, 2.3rem);
+  line-height: 1.2;
+  color: var(--cream);
+}
+
+.inside .prose p, .inside .prose ul {
+  margin-block: .85rem;
+}
+
+@media (min-width: 700px) {
+  .inside .toc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
