@@ -4,10 +4,10 @@
 <body class="inner-page"><a class="skip" href="#content">Skip to content</a><header class="bar wrap"><nav aria-label="Menu"><a href="../index.html#about">About</a><a href="../news/index.html">News</a><a href="index.html">Privacy</a></nav><div class="languages"><img src="../../assets/globe.svg" alt="" ><a lang="ru" hreflang="ru" href="../../privacy/index.html">RU</a><img src="../../assets/divider-dark.svg" alt="" class="divider"><a lang="en" hreflang="en" href="index.html" aria-current="page">EN</a></div>
       <button class="menu-toggle" data-open="menu" aria-haspopup="dialog" aria-controls="menu" aria-label="Menu"><img src="../../assets/menu.svg" alt="" ></button></header>
     <dialog id="menu" aria-label="Menu"><button class="close" autofocus aria-label="Close" data-close><img src="../../assets/close.svg" alt="" ></button>
-    <a href="../index.html" aria-label="Home"><picture><source media="(max-width: 700px)" srcset="../../assets/wordmark-mobile.svg"><img src="../../assets/wordmark.svg" alt="Whisper of the River" ></picture></a><nav><a href="../index.html#about">About</a><a href="../news/index.html">News</a><a href="index.html">Privacy</a></nav><a class="play menu-play" href="../index.html#release">Play</a></dialog><main id="content" class="inside wrap"><a href="../index.html">Home</a><p class="edition">Review edition dated 27 November 2026</p>
+    <a href="../index.html" aria-label="Home"><picture><source media="(max-width: 700px)" srcset="../../assets/wordmark-mobile.svg"><img src="../../assets/wordmark.svg" alt="Whisper of the River" ></picture></a><nav><a href="../index.html#about">About</a><a href="../news/index.html">News</a><a href="index.html">Privacy</a></nav><a class="play menu-play" href="../index.html#release">Play</a></dialog><main id="content" class="inside wrap"><a href="../index.html">Home</a><p class="edition">Review edition dated 2 December 2026</p>
 <h1>Privacy policy</h1>
 <p class="subtitle">Whisper of the River · Android game and official website.</p>
-<aside class="notice">Draft for the upcoming release. The ad-enabled Android test build uses a Yandex test ad unit. VK/myTarget mediation through Yandex is planned for release. An effective date for the approved edition has yet to be set.</aside>
+<aside class="notice">Pre-release review edition. This document describes Android version 0.67.0. The effective date of the final edition will be stated separately.</aside>
 <div class="document-layout">
 <nav class="toc" aria-label="On this page">
 <a href="#publisher">01. Who is responsible</a>
@@ -23,26 +23,27 @@
 <section id="publisher">
 <h2>01. Who is responsible</h2>
 <p>The publisher of <strong>Whisper of the River</strong> is <strong>Alexey Sergeevich Zenkin (Зенкин Алексей Сергеевич)</strong>, self-employed, Russia. <strong>LutikStudio</strong> is the studio name, not a separate legal entity. Support and privacy enquiries: <a href="mailto:al.mandarinne@mail.ru">al.mandarinne@mail.ru</a>.</p>
-<p>The publisher determines the purposes and handling of support enquiries received. Advertising and email providers participate under their own terms. This draft describes advertising in the test build and the studio’s plans for commercial release.</p>
+<p>The publisher determines the purposes and handling of support enquiries received. Advertising and email providers participate under their own terms. The following sections explain when the game contacts ad networks and what information they may receive.</p>
 </section>
 <section id="local">
 <h2>02. The game and local saves</h2>
+<p>The optional performance panel shows the frame rate and the time between frames. It keeps measurements in memory during play. The panel does not send them to the publisher.</p>
 <p>The game saves completed rivers, collected keepsakes, earned lights, unlocked boats, the selected boat and settings on your device. You can play without registering. The publisher operates no cloud save service or game analytics server. If you choose to attach a diagnostic report to an email, it is handled as a support enquiry.</p>
 </section>
 <section id="ads">
 <h2>03. Yandex, VK and advertising data</h2>
-<p>The ad-enabled Android build includes Yandex Mobile Ads SDK 8.5.0. When a collision ends a run, you can confirm that you are at least 16 and allow a test ad to load so you can continue. Your action starts the network request. You can also end the run without watching.</p>
-<p>For commercial release the studio plans to use rewarded ads from the Yandex Advertising Network, with VK/myTarget through Yandex mediation. The current test integration uses only a Yandex ad unit. Before enabling production ads the studio will confirm which SDKs and recipients are involved and what information is transmitted.</p>
-<p>When the device contacts an ad network, the network receives the IP address and technical request information. The SDK may process device and app information, technical identifiers, ad requests, impressions and interactions. These data support delivery, measurement, diagnostics, invalid traffic prevention and reward confirmation. In the current configuration personalisation and location collection are disabled and the app does not request Android Advertising ID permission. An IP address can indicate an approximate location.</p>
-<p>The provider for test ads is Yandex LLC. VK LLC is also planned as a mediation partner for release. The precise data categories, provider retention periods, processing countries and onward recipients still need to be checked against the final configuration. Provider documents are linked below.</p>
+<p>On first launch the game asks whether you are at least 16 and saves your answer on the device. It requests no ads until you give separate permission. If you say you are under 16, you can play without ads. If you are at least 16 and allow ads, a Yandex ad may appear automatically on the victory screen after every third river you complete for the first time. The game may preload it during that run. Replays and losses do not count. If the ad is unavailable, your victory is saved and you can continue playing.</p>
+<p>After losing your last life, you can choose to watch a video for three lives. Yandex or VK/myTarget may supply it through Yandex Mediation. When the network confirms the reward, your boat gets three lives, once per run. Cancelling the request or closing the video before reward confirmation gives no extra lives.</p>
+<p>When the device contacts an ad network, the network receives the IP address and technical request information. The SDK may process device and app information, technical identifiers, ad requests, impressions and interactions. These data support delivery, measurement, diagnostics, invalid traffic prevention and reward confirmation. The game does not grant the networks permission to personalise ads. Device location tracking is disabled in the SDK settings. The APK does not request Android location permissions or the AD_ID advertising identifier permission. An IP address can indicate an approximate location.</p>
+<p>The advertising mediation partners are Yandex LLC and VK LLC. The precise data categories, provider retention periods, processing countries and onward recipients still need to be checked against the final configuration. Provider documents are linked below.</p>
 <p>
 <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android" rel="noreferrer">Yandex Mobile Ads SDK data</a> · <a href="https://yandex.ru/legal/confidential/ru/" rel="noreferrer">Yandex privacy policy</a> · <a href="https://help.mail.ru/legal/terms/adsvk/partners-doc-offer-for-residents/" rel="noreferrer">VK partner offer</a> · <a href="https://help.mail.ru/legal/terms/adsvk/partners-doc-terms-for-residents/" rel="noreferrer">VK partner terms</a>
 </p>
 </section>
 <section id="choice">
 <h2>04. Your choices and withdrawal</h2>
-<p>In the current build you choose at the offer to continue a run. Select the option to end the run to decline. You can cancel an ad while it is loading and skip later offers to avoid new requests. You keep lights and keepsakes already earned.</p>
-<p>For release, the studio plans to admit players aged 16 or older after two separate actions. Players accept the game terms and give permission for advertising data processing. Withdrawing permission in the privacy menu will stop new ad requests and preserve progress. Re-entering the game will require fresh permission. A 16+ declaration does not verify age or replace a legal representative’s involvement where required. Review of the entry conditions for players aged 16–17 is ongoing.</p>
+<p>To turn off ads, open Settings, choose Advertising, then choose to play without ads. The game remembers this choice after restart. Your lights and keepsakes are preserved. Ads are disabled for players under 16.</p>
+<p>You can decline advertising when first asked or turn it off later. You can still play, open your collection and spend the lights you have earned. Once ads are turned off, the game stops requesting new ads. On your next launch, you can keep playing with your saved choice.</p>
 <p>Declining new requests does not undo data already transmitted. Contact the publisher about deletion of previously transmitted information. A separate request to the provider may be necessary.</p>
 </section>
 <section id="support">
